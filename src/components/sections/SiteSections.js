@@ -1,0 +1,12 @@
+export { Nav } from "./Nav";
+export { Hero } from "./Hero";
+export { FadeUp } from "./FadeUp";
+export { SectionHeader } from "./SectionHeader";
+export { ResearcherSection } from "./ResearcherSection";
+export { ProjectCard, ProjectsSection } from "./ProjectsSection";
+export { PeopleSection } from "./PeopleSection";
+export { PublicationsSection } from "./PublicationsSection";
+export { FacilitiesSection } from "./FacilitiesSection";
+export { NewsSection } from "./NewsSection";
+export { GallerySection } from "./GallerySection";
+export { Footer } from "./Footer";
